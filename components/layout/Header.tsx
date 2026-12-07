@@ -50,6 +50,7 @@ export default function Header() {
                 "shrink-0 transition-all duration-500",
                 scrolled ? "size-8" : "size-[52px]",
               ].join(" ")}
+              unoptimized
               priority
             />
             <span

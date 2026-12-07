@@ -81,7 +81,7 @@ export default function AboutPage() {
               <p>Almost 20 years have passed since Trece Martires City Water District was created. Many concessionaires — particularly newly resettled residents — have wondered how it all began.</p>
             </div>
             <figure className={styles.historyPhoto}>
-              <Image src="/img4.jpg" alt="TMCWD staff group photograph" width={5184} height={2912} sizes="(max-width: 700px) 100vw, 560px" />
+              <Image src="/img4.jpg" alt="TMCWD staff group photograph" width={1120} height={630} sizes="(max-width: 700px) 100vw, 560px" />
               <figcaption>
                 <span>THE PEOPLE BEHIND TMCWD</span>Trece Martires City Water District staff
               </figcaption>
@@ -185,7 +185,7 @@ export default function AboutPage() {
                   <p>Office of the Board of Directors</p>
                   </div>
                   <div className={styles.boardPhoto}>
-                    <Image src={photo} alt={name} fill sizes="(max-width: 600px) 90px, 110px" />
+                    <Image src={photo} alt={name} fill sizes="(max-width: 600px) 90px, 140px" />
                   </div>
                 </article>
               ))}
@@ -210,7 +210,7 @@ export default function AboutPage() {
                   </div>
                   <div className={styles.boardPhoto}>
                     {photo
-                      ? <Image src={photo} alt={name || role} fill sizes="(max-width: 600px) 90px, 110px" />
+                      ? <Image src={photo} alt={name || role} fill sizes="(max-width: 600px) 90px, 140px" />
                       : <UserRound size={40} strokeWidth={1} aria-hidden="true" />
                     }
                   </div>

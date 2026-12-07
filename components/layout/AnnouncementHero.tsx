@@ -54,6 +54,7 @@ export default function AnnouncementHero({
             width={176}
             height={176}
             sizes="(max-width: 700px) 88px, 176px"
+            unoptimized
           />
         </div>
       </div>

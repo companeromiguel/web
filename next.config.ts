@@ -72,6 +72,19 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "**.fbcdn.net" },
       { protocol: "https", hostname: "**.facebook.com" },
     ],
+    // 30-day cache for static assets — dramatically reduces re-transformations
+    minimumCacheTTL: 2592000,
+    // Required in Next.js 16; restrict to the single quality used site-wide
+    qualities: [75],
+    // Serve WebP (and AVIF where supported) for local optimized images
+    formats: ["image/avif", "image/webp"],
+    // Tightened breakpoints — remove redundant sizes to cut unique transforms
+    // Covers mobile (390), small tablet (640), tablet (768), laptop (1080),
+    // desktop (1280), wide (1920) — 6 instead of the 8-entry default
+    deviceSizes: [390, 640, 768, 1080, 1280, 1920],
+    // Small fixed-dimension images use imageSizes; keep only sizes actually
+    // requested by the app: 80px logos, 90/110px portraits, 140px portraits
+    imageSizes: [80, 96, 128, 144, 256],
   },
   trailingSlash: true,
   // Local dev: allow requests from LAN IP

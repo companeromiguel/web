@@ -37,7 +37,7 @@ export default function ServiceHero({ title, description, slug }: { title: strin
         </nav>
       </div>
       <div className={styles.districtSeal}>
-        <Image src="/logo.png" alt="Trece Martires City Water District" width={176} height={176} sizes="(max-width: 700px) 88px, 176px" />
+        <Image src="/logo.png" alt="Trece Martires City Water District" width={176} height={176} sizes="(max-width: 700px) 88px, 176px" unoptimized />
       </div>
     </div>
     <svg className={styles.wave} viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true">

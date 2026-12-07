@@ -44,7 +44,7 @@ export default function Footer() {
           {/* Col 1–2: Identity + Contact */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-2">
-              <Image src="/logo.png" alt="TMCWD seal" width={20} height={20} className="size-5 shrink-0" />
+              <Image src="/logo.png" alt="TMCWD seal" width={20} height={20} unoptimized className="size-5 shrink-0" />
               <span className="text-xs font-semibold text-white/90 tracking-tight leading-snug">
                 Trece Martires City Water District
               </span>
@@ -80,6 +80,7 @@ export default function Footer() {
                 alt="Republika ng Pilipinas"
                 width={64}
                 height={64}
+                unoptimized
                 className="w-16 h-16 object-contain shrink-0 opacity-75"
               />
               <div className="text-[11px] text-white/35 leading-snug">

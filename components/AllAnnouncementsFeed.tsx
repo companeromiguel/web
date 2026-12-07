@@ -100,6 +100,7 @@ export default function AllAnnouncementsFeed() {
         >
           {item.image ? (
             <Image src={item.image} alt="" aria-hidden="true" width={960} height={960}
+              unoptimized
               className={styles.image} />
           ) : (
             <div className={`${styles.image} flex items-center justify-center bg-[#DEEEFA]`}>

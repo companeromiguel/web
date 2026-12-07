@@ -251,7 +251,7 @@ export default function SoaImageHotspots() {
   return (
     <div className="soa-root">
       <div className="soa-img-wrap" ref={imgWrapRef} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-        <Image src="/SOA_v.png" alt="TMCWD Statement of Account" width={501} height={2001} className="soa-img" priority />
+        <Image src="/SOA_v.png" alt="TMCWD Statement of Account" width={501} height={2001} sizes="(max-width: 600px) 95vw, 501px" className="soa-img" priority />
 
         {hotspots.map(h => {
           const isOn = desktopActive === h.id;

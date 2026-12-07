@@ -174,6 +174,7 @@ export default function StatsCounter() {
                 alt={alt}
                 width={80}
                 height={80}
+                unoptimized
                 className="size-20 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-150"
               />
             </Link>
@@ -191,6 +192,7 @@ export default function StatsCounter() {
                 alt={alt}
                 width={80}
                 height={80}
+                unoptimized
                 className="size-20 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-150"
               />
               {label === "gov.ph" && (
